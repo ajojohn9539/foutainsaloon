@@ -31,11 +31,11 @@ export default function CtaBanner() {
           </a>
 
           <a
-            href="tel:+971558401265"
+            href="tel:+971 55 112 4338"
             className="px-8 py-4 border-2 border-white text-white font-bold text-xs rounded-full hover:bg-white hover:text-[#1c1c1c] transition-all inline-flex items-center gap-2"
           >
             <PhoneCall className="w-4 h-4" />
-            <span>Call +971 55 840 1265</span>
+            <span>Call +971 55 112 4338</span>
           </a>
         </div>
 

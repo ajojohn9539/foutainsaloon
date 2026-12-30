@@ -84,7 +84,7 @@ export default function ContactSection() {
                 className="btn-shakirovna-gold w-full py-4 text-xs rounded-full shadow-md"
               >
                 <MessageSquare className="w-4 h-4" />
-                <span>Quick WhatsApp Booking (+971 55 840 1265)</span>
+                <span>Quick WhatsApp Booking (+971 55 112 4338)</span>
               </a>
             </div>
           </div>
